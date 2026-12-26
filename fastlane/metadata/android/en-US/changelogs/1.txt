@@ -1,0 +1,7 @@
+Initial release (v1.0.0)
+- Pure Black OLED, Dark, and Light themes with 6 accent palettes
+- Contacts & Favorites tabs with A-Z fast scroller and deduplication
+- Full contact profile with Call, SMS, Email, Copy, Share, Birthday & Notes
+- Create, edit, and delete contacts with Birthday date picker
+- Offline .vcf (vCard) export and import
+- Seamless intent integration with Fosskit Phone

@@ -1,0 +1,10 @@
+Fosskit Contacts is a lightweight, privacy-focused, 100% offline contacts manager built with Kotlin and Jetpack Compose. Part of the Fosskit open-source Android suite.
+
+Features:
+- Pure Black OLED, Dark, and Light themes with 6 accent palettes
+- Fast A-Z index scroller and instant search
+- Smart contact deduplication across synced accounts
+- Full contact management: Call, SMS, Email, Birthday picker, Notes, Favorites, Copy & Share
+- Offline .vcf (vCard 3.0) backup and restore
+- Seamless integration with Fosskit Phone
+- Zero internet permission, zero ads, zero trackers
